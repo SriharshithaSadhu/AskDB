@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+*.env
+.venv*/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Data and uploads
+user_dbs/
+/data/*.db
+/data/*.sqlite
+/data/*.sqlite3
+
+# Logs
+logs/
+*.log
